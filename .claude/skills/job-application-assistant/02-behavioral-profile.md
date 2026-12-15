@@ -4,51 +4,46 @@ framework_version: 1.0.0
 
 # Behavioral Profile
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- You can use results from PI, DISC, Myers-Briggs, StrengthsFinder, or a self-assessment -->
-
 ## Overview
-[YOUR_NAME]'s behavioral assessment identifies them as a **[PROFILE_TYPE]** pattern. [1-2 SENTENCE_SUMMARY].
+No formal behavioral assessment or broader work-style self-assessment has been provided. Do not infer personality traits from the CV. The candidate has explicitly identified forecasting, optimization, Monte Carlo methods, and applied mathematics or data science in industry as motivating work.
 
 ## Core Behavioral Drives
 
 | Drive | Level | Meaning |
 |-------|-------|---------|
-| [DRIVE_1] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_2] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_3] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_4] | [LEVEL] | [DESCRIPTION] |
+| Analytical problem-solving | Interest stated | Enjoys forecasting, optimization, Monte Carlo methods, and applied mathematics |
+| Industry application | Interest stated | Prefers applying quantitative methods to data science problems in industry |
+| Hybrid work | Preference stated | Hybrid is preferred; exact schedule is unspecified |
+| LLM/agent development | Lower preference | Prefers to avoid roles dominated by LLM or agent work |
 
 ## Strongest Behaviors
-- **[BEHAVIOR_1]:** [DESCRIPTION]
-- **[BEHAVIOR_2]:** [DESCRIPTION]
-- **[BEHAVIOR_3]:** [DESCRIPTION]
+- **Quantitative delivery (CV evidence):** Reports measurable model outcomes across forecasting, classification, and anomaly detection.
+- **End-to-end ML (CV evidence):** Experience includes modeling, geospatial data pipelines, evaluation, explainability, and Docker workflows.
+- No personality or interpersonal traits have been assessed.
 
 ## How You Work Best
-- [ENVIRONMENT_PREFERENCE_1]
-- [ENVIRONMENT_PREFERENCE_2]
-- [ENVIRONMENT_PREFERENCE_3]
+- Hybrid work is preferred.
+- Work involving forecasting, optimization, Monte Carlo methods, and applied mathematics/data science is motivating.
+- Team structure, autonomy, pace, and communication preferences have not been specified.
 
 ## Growth Areas (frame positively in applications)
-- **[AREA_1]:** [HOW_TO_FRAME_IT_POSITIVELY]
-- **[AREA_2]:** [HOW_TO_FRAME_IT_POSITIVELY]
+- Not provided; ask before characterizing any skill or behavioral growth area.
 
 ## Mapping to Job Posting Language
 
-When a job posting mentions these keywords, it's a **strong behavioral fit**:
-- [KEYWORD_OR_PHRASE_THAT_MATCHES_YOUR_STYLE]
-- [ANOTHER_KEYWORD]
+When a job posting emphasizes these areas, it is likely aligned with the stated interests:
+- Forecasting, time-series modeling, optimization, Monte Carlo methods, applied mathematics, and industrial data science.
+- Hybrid work, subject to the role's actual location and schedule.
 
-When a job posting mentions these, flag as **potential friction** (not deal-breaker):
-- [KEYWORD_OR_PHRASE_THAT_MIGHT_CLASH]
-- [ANOTHER_KEYWORD]
+Flag for discussion, but do not treat as a hard skills gap:
+- Roles where LLM or agent development dominates the day-to-day work.
 
 ## Management Style Preferences
-- [WHAT_MANAGEMENT_STYLE_WORKS_FOR_YOU]
-- [WHAT_DOESN'T_WORK]
+- Hybrid work is preferred.
+- Other management and team-style preferences have not been provided.
 
 ## Using This in Applications
-- **Cover letters:** [HOW_TO_WEAVE_IN_BEHAVIORAL_STRENGTHS]
-- **CV:** [WHAT_TO_EMPHASIZE]
-- **Interviews:** [WHAT_STAR_EXAMPLES_TO_USE]
-- **Don't overstate:** [WHAT_NOT_TO_CLAIM]
+- **Cover letters:** Connect the role's quantitative problems to the candidate's stated interest in forecasting, optimization, and applied mathematics.
+- **CV:** Emphasize documented modeling results, geospatial pipelines, and end-to-end ML delivery.
+- **Interviews:** Use the forecasting, EVOROADS, and vehicle-classification examples in `07-interview-prep.md`.
+- **Don't overstate:** Do not claim a formal behavioral profile, specific interpersonal traits, or hands-on Monte Carlo experience; Monte Carlo methods are a stated interest.

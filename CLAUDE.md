@@ -1,10 +1,10 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Alberto Gámez González
 
 <!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+<!-- Candidate information is based on the supplied CV and setup answers. -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Alberto Gámez González, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -13,79 +13,86 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
+<!-- This section is based on the supplied CV and setup answers. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Alberto Gámez González
+- **Location:** Madrid, Spain (Madrid-area search; hybrid preferred; commute radius not specified)
+- **Phone:** +34 652659970
+- **Email:** agamezgonzalez1@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/alberto-g%C3%A1mez-gonz%C3%A1lez-758750153/
+- **GitHub:** https://github.com/Albertouskas
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
+  | Spanish | Native |
+  | English | C1 |
+  | German | A2 (basic; not a professional working language) |
   <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
   working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
   undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
   lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
   04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+- **CV language:** English
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Employed at INDRA as Data Scientist / Machine Learning Engineer (June 2025–present, per CV)
+- **CV headline:** "Data Scientist" (the current LinkedIn headline has not been independently confirmed)
 
 ### Education
 <!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Master's in Applied Mathematics and Computation** (2024–2025) - Carlos III
+- **Bachelor of Arts in Mathematics, exchange** (2023–2024) - Marquette University
+- **Bachelor's in Applied Mathematics** (2020–2024) - Loyola University
 
 ### Professional Experience
 <!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Data Scientist / Machine Learning Engineer** (June 2025–present) - **INDRA** (Madrid, Spain)
+  - Traffic forecasting (April 2026–present): models for traffic intensity, speed, and occupancy reached up to R-squared 95.4% and 12.5% WAPE on a test dataset of more than 16,000 observations.
+  - Built geospatial pipelines integrating Open-Meteo and AEMET APIs with road-network information; used SHAP to identify five influential environmental factors affecting prediction errors.
+  - EVOROADS (October 2025–April 2026): anomaly detection on more than 2 million accelerometer records achieved 98% precision for road-surface degradation; reconstructed and analyzed more than 1.2 million vehicle trips.
+  - Toll Systems (June–October 2025): vehicle classification achieved 99.48% accuracy; traffic-flow forecasting achieved R-squared 0.71 and 28.41% MAPE.
+  - Also prototyped AWS Bedrock reporting assistance and RAG agents; this is experience, but LLM/agent-heavy work is not a preferred focus.
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Python, statistical and predictive modeling, machine learning, time-series forecasting, feature engineering, model evaluation
+- **Secondary:** SQL, R, scikit-learn, TensorFlow, PyTorch, SHAP, Docker, MLflow, REST APIs
+- **Domain:** Applied mathematics, traffic and mobility analytics, geospatial modeling, road-condition analysis
+- **Software:** pandas, NumPy, GeoPandas, OSMnx, Valhalla, SQL Server, PostgreSQL, Open-Meteo and AEMET APIs, AWS Bedrock, Git, Matplotlib, Seaborn, Plotly (basic)
 
 ### Certifications
 <!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+No certifications are listed in the supplied CV.
 
 ### Publications
 <!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+No publications are listed in the supplied CV.
 
 ### Awards
 <!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+No awards are listed in the supplied CV.
 
 ### Behavioral Profile
 <!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **Assessment:** No formal behavioral assessment or self-assessment has been provided; do not infer personality traits.
+- **Evidence from CV:** End-to-end ML development, model benchmarking, geospatial data pipelines, and quantified project outcomes.
+- **Growth areas:** Not provided.
+- **Work preference:** Hybrid preferred; other team and management preferences are not yet specified.
 
 ### What Excites You
 <!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Forecasting, optimization, Monte Carlo methods, and applied mathematics or data science in industry.
+- Prefer to avoid roles dominated by LLMs or agent development.
 
 ### Target Sectors
 <!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Fintech: slight preference; no target companies specified.
+- Open to other sectors; transportation, mobility, and infrastructure are relevant to existing experience.
 
 ### Deal-breakers
 <!-- Hard constraints on job search. Language requirements are handled separately and
 automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Hybrid work is preferred; no firm deal-breakers or commute limit were specified.
+- Avoid roles where LLM/agent work dominates the day-to-day responsibilities.
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

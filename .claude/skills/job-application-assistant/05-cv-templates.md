@@ -59,7 +59,7 @@ Expected output: `Output written on main_<company>_<role>.pdf (2 pages, ...)`. A
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Alberto Gámez González - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -69,13 +69,13 @@ Expected output: `Output written on main_<company>_<role>.pdf (2 pages, ...)`. A
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
+\name{Alberto Gámez}{González}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
-\extrainfo{\href{[YOUR_LINKEDIN_URL]}{LinkedIn}, \href{[YOUR_GITHUB_URL]}{GitHub}}
+\address{Madrid, Spain}{}{}
+\phone[mobile]{+34 652659970}
+\email{agamezgonzalez1@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/alberto-g\%C3\%A1mez-g\%C3\%B3nz\%C3\%A1lez-758750153/}{LinkedIn}, \href{https://github.com/Albertouskas}{GitHub}}
 
 \begin{document}
 \makecvtitle
@@ -137,11 +137,14 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 **Create 2-3 profile statement templates for your main role types:**
 
 <!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Data Scientist / forecasting roles:**
+> Data scientist with a Master's in Applied Mathematics and Computation and industry experience building predictive models for traffic forecasting, vehicle classification, and road-surface anomaly detection. Delivers end-to-end work from geospatial data pipelines and feature engineering through benchmarking and explainability, including traffic models reaching up to 95.4% R-squared and 12.5% WAPE on a test dataset of more than 16,000 observations.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Machine Learning Engineer roles:**
+> Machine learning engineer with an applied mathematics background and experience developing and evaluating models across forecasting, classification, and anomaly detection. Builds reproducible workflows and geospatial data pipelines using Python, SQL, Docker, and ML tooling, with documented results across datasets containing millions of records and trips.
+
+**For Applied Scientist roles:**
+> Applied scientist with a Master's in Applied Mathematics and Computation, focused on using statistical modeling, forecasting, and geospatial analytics to solve industry problems. Particularly motivated by forecasting, optimization, Monte Carlo methods, and computationally intensive applied mathematics.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 

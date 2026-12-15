@@ -14,28 +14,35 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 ## Ready-Made STAR Examples
 
-<!-- These are populated by /setup from your actual experience. Below are templates showing the format. -->
+<!-- Drafts use only claims stated in the supplied CV; add project context and personal details before interviewing. -->
 
-### 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT - what was happening, what was the problem]
-**T:** [YOUR RESPONSIBILITY - what you specifically needed to do]
-**A:** [WHAT YOU DID - specific actions, tools, methods]
-**R:** [OUTCOME - measurable results, adoption, impact]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 1. Traffic Forecasting (Forecasting, model evaluation, explainability)
+**S:** The project needed predictions for traffic intensity, speed, and occupancy using a test dataset of more than 16,000 observations.
+**T:** Develop and benchmark machine-learning models for those traffic measures.
+**A:** Built and compared predictive models, integrated weather APIs and road-network information into geospatial pipelines, and applied SHAP to examine factors affecting prediction errors.
+**R:** Models reached up to 95.4% R-squared and 12.5% WAPE; SHAP analysis identified five influential environmental factors.
+**Use for:** "Tell me about a model you developed.", "How do you evaluate and explain model performance?"
 
-### 2. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 2. EVOROADS (Anomaly detection, large datasets, geospatial pipelines)
+**S:** Road-surface degradation needed to be identified from vehicle sensor data to support maintenance prioritization.
+**T:** Develop anomaly-detection models and process the associated accelerometer and trip data.
+**A:** Worked with more than 2 million accelerometer records and built geospatial workflows with OSMnx, GeoPandas, and Valhalla to reconstruct vehicle trips; containerized ML workflows with Docker.
+**R:** The models achieved 98% precision in identifying road-surface degradation, and the pipelines reconstructed and analyzed more than 1.2 million trips.
+**Use for:** "How have you handled a large or complex dataset?", "Describe a model with a measurable real-world outcome."
 
-### 3. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 3. Toll Systems (Classification, time-series forecasting, SQL)
+**S:** Toll-system workflows needed vehicle classification and traffic-flow predictions, with data accessible to ML pipelines.
+**T:** Develop classification and forecasting models and improve database query performance.
+**A:** Used scikit-learn for vehicle classification, HistGradientBoosting for traffic-flow forecasting, and optimized SQL Server and PostgreSQL queries.
+**R:** Vehicle classification achieved 99.48% accuracy; traffic-flow forecasts achieved R-squared 0.71 and 28.41% MAPE.
+**Use for:** "Tell me about a project where you balanced multiple modeling tasks.", "How have you improved a data pipeline?"
+
+### 4. RAG and Jira Reporting Prototypes (LLM evaluation, AWS Bedrock)
+**S:** Repetitive Jira time-reporting and role-specific guidance were explored as LLM-assisted workflows.
+**T:** Prototype an assistant and evaluate retrieval relevance for RAG agents.
+**A:** Used AWS Bedrock for the Jira assistant and evaluated RAG retrieval using precision and recall.
+**R:** Retrieval performance was measured to improve response relevance; no additional quantified outcome is stated in the CV.
+**Use for:** "How do you evaluate an LLM or retrieval workflow?", "Describe a prototype you built."
 
 <!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
 

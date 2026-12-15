@@ -10,6 +10,8 @@ framework_version: 1.2.6
 
 If the candidate is not a citizen or permanent resident of the country they are applying in, run this first. It is a hard filter, not a scoring dimension, and it is separate from work-permit *timing*: timing asks "can they work the required hours yet?", eligibility asks "are they permitted to hold this job at all?". A candidate can pass timing and still be categorically excluded.
 
+The candidate's citizenship and work authorization have not been provided. Verify the applicable country-specific requirement before scoring roles that state an eligibility restriction; do not infer authorization from residence or language.
+
 Read the posting's eligibility / work rights / "who can apply" section **verbatim** and classify:
 
 | Posting wording | Verdict |
@@ -60,9 +62,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Python, statistical and predictive modeling, machine learning, time-series forecasting, feature engineering, model evaluation, and geospatial data pipelines.
+**Moderate match areas:** scikit-learn, TensorFlow, PyTorch, SHAP, SQL, R, Docker, MLflow, and geospatial tools (GeoPandas, OSMnx, Valhalla); depth varies by tool.
+**Weak match areas:** No specific skill gaps have been confirmed. Do not treat omissions from the CV as proof of inability; verify role-specific requirements with the candidate.
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -74,9 +76,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Applied ML for traffic forecasting, vehicle classification, road-surface anomaly detection, and geospatial mobility analytics.
+**Moderate:** Transportation infrastructure, toll systems, geospatial data engineering, and LLM/RAG prototyping.
+**Entry-level:** Early-career individual-contributor roles; calibrate seniority to the posting rather than assuming senior-level tenure.
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -91,10 +93,8 @@ Does the role and company culture match the behavioral profile?
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
-- Frequent international travel: FLAG (discuss with user)
+- Madrid area: PASS; hybrid work is preferred.
+- Commute radius, remote-work preference, relocation, and travel tolerance beyond this are not specified; confirm before treating them as pass/fail.
 
 ### 5. Career Alignment & Motivation (0-100)
 Does this role advance career goals and contain tasks that energize?
@@ -107,19 +107,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Pursue Data Scientist, Machine Learning Engineer, and Applied Scientist roles with mathematical and computational content.
+- Apply forecasting, optimization, Monte Carlo methods, and applied mathematics/data science to industry problems.
+- Maintain an open sector scope, with a slight preference for fintech; avoid roles dominated by LLM or agent development.
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
+- Tasks that energize: forecasting, optimization, Monte Carlo methods, applied mathematics, and industrial data science.
+- Tasks to de-emphasize: work dominated by LLMs or agent development.
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Not provided; do not assume.
+- **Flexibility**: Hybrid work preferred; schedule constraints not specified.
+- **Professional development**: Prioritize mathematical and computational depth in applied industry problems.
 
 ### 6. Salary Benchmark (Optional)
 
